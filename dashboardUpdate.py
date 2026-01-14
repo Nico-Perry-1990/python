@@ -42,7 +42,7 @@ def actualizar_y_exportar_completo():
         hojas_en_archivo = [sh.Name for sh in wb_origen.Sheets]
         for h in hojas_objetivo:
             if h not in hojas_en_archivo:
-                print(f"❌ ERROR: La hoja '{h}' no existe en el Excel.")
+                print(f"ERROR: La hoja '{h}' no existe en el Excel.")
                 print(f"Hojas disponibles: {hojas_en_archivo}")
                 return
 
